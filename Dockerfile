@@ -1,4 +1,2 @@
-FROM jenkins/jenkins:lts
-USER root
-RUN apt-get update && apt-get install -y docker.io && rm -rf /var/lib/apt/lists/*
-USER jenkins
+FROM nginx:alpine
+COPY 1.png /usr/share/nginx/html/1.png
